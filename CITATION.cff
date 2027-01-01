@@ -8,6 +8,8 @@ identifiers:
   - type: url
     value: "https://aixiv.online/abs/2701.00572"
     description: "aiXiv:2701.00572"
+doi: 10.5281/zenodo.25865560
+version: 1.0.0
 license: CC0-1.0
 date-released: 2027-01-01
 keywords: [property B, hypergraph colouring, 2-degenerate hypergraphs, Erdős problems, Lean 4, proof simplification, AI-generated proof]

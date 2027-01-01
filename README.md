@@ -1,5 +1,7 @@
 # 9BM_simplified_proof_erdos_1022: a simplified Lean proof for Erdős problem 1022
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25865560.svg)](https://doi.org/10.5281/zenodo.25865560)
+
 **Not a new theorem.** This repo does not solve an open problem. It has a shorter formal proof of a known result (solved in 2013 by D. Wood, and independently by KoishiChan).
 
 **Claim:** the answer "no" to Erdős problem [1022](https://www.erdosproblems.com/1022) on sparse families of sets without property B, and the bound c_t < 2, have a formal proof with 64 lines of code.
@@ -48,4 +50,4 @@ The mathematics is due to others: see [novelty.md](novelty.md). This Lean proof 
 Part of the ProofArchive collection. Released under CC0 1.0 (public domain); see [LICENSE](LICENSE).
 The statements in `proof/Check.lean` are from [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) (Apache-2.0).
 Also on aiXiv: [aiXiv:2701.00572](https://aixiv.online/abs/2701.00572).
-Please cite with [CITATION.cff](CITATION.cff).
+Please cite with [CITATION.cff](CITATION.cff). Archived on Zenodo: [doi:10.5281/zenodo.25865560](https://doi.org/10.5281/zenodo.25865560) (release v1.0.0).
